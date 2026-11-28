@@ -1,0 +1,24 @@
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 环境密钥文件
+.env
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 日志、临时文件
+*.log
+*.tmp
+
+# Streamlit缓存
+.streamlit/cache/
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
